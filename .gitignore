@@ -1,0 +1,40 @@
+﻿__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# AI model dosyalari ve cache
+models/
+*.gguf
+
+# Python sanal ortam
+gpu-env/
+
+# Derleme loglari
+build-log*.txt
+
+# Gecici calisma dosyalari
+work/
+
+# Docker ve yerel cache
+.cache/
+
+# Eski Dockerfile yedegi
+Dockerfile.backup
+
+src/yzo205_chat/model.py.backup
